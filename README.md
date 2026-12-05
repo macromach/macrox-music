@@ -4,13 +4,13 @@
 
 **All-in-One Android Music Player • Offline + Online • Spotify & YouTube Playlist Importer**
 
-[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=d0a98f&label=Latest%20Version)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Android-1DB954?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/YOUR_REPO/total?style=for-the-badge&color=3b82f6)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)
+[![Latest Release](https://img.shields.io/github/v/release/macromach/macrox-music?style=for-the-badge&color=d0a98f&label=Latest%20Version)](https://github.com/macromach/macrox-music/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Android-1DB954?style=for-the-badge&logo=android&logoColor=white)](https://github.com/macromach/macrox-music/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/macromach/macrox-music/total?style=for-the-badge&color=3b82f6)](https://github.com/macromach/macrox-music/releases)
 
 <br />
 
-<a href="https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest">
+<a href="https://github.com/macromach/macrox-music/releases/latest">
   <img src="https://img.shields.io/badge/⬇️_Download_Latest_APK-1DB954?style=for-the-badge&logoColor=white" height="44" alt="Download Latest APK" />
 </a>
 
@@ -35,7 +35,7 @@
 ## 📲 How to Install
 
 1. Tap the **Download Latest APK** button above (or go to [Releases](https://github.com/macromach/macrox-music/releases/latest)).
-2. Download `Macrox-Music-v1.0.0.apk` from **Assets**.
+2. Download the `.apk` file from **Assets**.
 3. Open the APK on your Android phone.
 4. Enable **"Install from Unknown Sources"** if asked, and tap **Install**.
 
